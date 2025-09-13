@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="grid.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Gihozo Kundwa Pacis</h1>
+            <p class="substitle">Master CSS Grid and card layouts with this
+                interactive practice tool. Experiment with different layouts
+                and see the code in action!
+            </p>
+        </header>
+        <section class="instructions">
+            <h2>How to Practice</h2>
+            <div class="instruction-grid">
+                <div class="instruction-card">
+                    <h3><i class="fas fa-grid">Grid Layout</h3>
+                        <p>Use the buttons to change the grid layout. observe how the CSS code changes with each layout.</p>
+                </div>
+                <div class="instruction-card">
+                    <h3><i class="fas fa-desktop"></i>Responsive Design</h3>
+                    <p>Resize your browser to see how the grid and cards 
+                        adapt to different screen sizes.</p>
+                </div>
+                <div class="instruction-card">
+                    <h3><i class="fas fa-code"></i>Study the Code</h3>
+                    <p>Examine the CSS code examples to understand how to implent these 
+                        layouts in your own projects,
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="grid-practice">
+            <div class="practice-header">
+                <h2> CSS Grid Practice</h2>
+                <div class="controls">
+                    <button onclick="changeLayout(1)">Layout 1</button>
+                    <button onclick="changeLayout(2)">Layout 2</button>
+                    <button onclick="changeLayout(3)">Layout 3</button>
+                </div>
+
+            </div>
+            <div class="grid-container" id="gridContainer">
+                <div class="grid-item">Item 1</div>
+                <div class="grid-item">Item 2</div>
+                <div class="grid-item">Item 3</div>
+                <div class="grid-item">Item 4</div>
+                <div class="grid-item">Item 5</div>
+                <div class="grid-item">Item 6</div>
+            </div>
+            <div class="code-example">
+                <p>/* Current Grid CSS Code*/</p>
+                <pre id="gridCode">display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    gap: 20px;
+                </pre>
+            </div>
+        </section>
+        <section class="card-practice">
+            <h2>Card Layout Practice</h2>
+            <p>These responsive cards are built using CSS Grid.Resiza your browser to see how they adapt to different screen sizes.</p>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mountain Adventure</h3>
+                        <p>Explore the breathtaking beauty of mountain ranges with our guided tours.
+                            Perfect for outdoor enthusiasts.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">$199</span>
+                            <button>Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Beach Getway</h3>
+                        <p>Relax on pristine beaches with crystal clear water.
+                            Our all-inclusive packages ensure a stress vacation.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">$249</span>
+                            <button class="card-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Forest Retreat</h3>
+                        <p>Immerse yourself in the tranquility of ancient 
+                            forest. Disconnect from technology and reconnect 
+                            with nature
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">$179</span>
+                            <button class="card-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="code-example">
+                <p>/*Cards Grid CSS Code*/</p>
+                <pre>.cards-container {
+                    display:grid;
+                    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                    gap:25px;}
+                </pre>
+            </div>
+        </section>
+        
+    </div>
+</body>
+</html>
